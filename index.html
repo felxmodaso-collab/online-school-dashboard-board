@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Board Report · Онлайн-школа</title>
+  <meta name="description" content="Прототип еженедельного отчёта для совета директоров онлайн-школы — executive summary, health indicators, ключевые метрики, риски и возможности." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Letterhead -->
+  <header class="letterhead">
+    <div class="letterhead-left">
+      <div class="lh-logo">
+        <span class="lh-logo-mark">SA</span>
+      </div>
+      <div>
+        <div class="lh-brand">School Analytics</div>
+        <div class="lh-tagline">Еженедельный отчёт для совета директоров</div>
+      </div>
+    </div>
+    <div class="letterhead-right">
+      <div class="lh-meta-row"><span class="lh-meta-label">Период</span><span class="lh-meta-value">Неделя 18 · 27 апр – 3 мая 2026</span></div>
+      <div class="lh-meta-row"><span class="lh-meta-label">Подготовлен</span><span class="lh-meta-value">Финансовый директор</span></div>
+      <div class="lh-meta-row"><span class="lh-meta-label">Дата</span><span class="lh-meta-value">04 мая 2026</span></div>
+      <div class="lh-meta-row"><span class="lh-meta-label">Документ</span><span class="lh-meta-value mono">BR-2026-W18</span></div>
+    </div>
+  </header>
+
+  <hr class="sep-thick" />
+
+  <!-- Executive Summary -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">01</div>
+      <h2 class="section-title">Резюме</h2>
+    </div>
+    <div class="exec-summary">
+      <p class="lede">
+        На неделе 18 школа продолжила траекторию ускоренного роста при параллельном улучшении операционной эффективности.
+        Выручка достигла <strong>₽4.21M</strong> (+18.2% к предыдущей неделе), при этом средний чек вырос на 6.4% за счёт смещения структуры продаж в сторону премиум-курсов.
+        Основной риск недели — снижение completion rate на 2.1 п.п.; источник идентифицирован, корректирующие действия запланированы.
+      </p>
+      <ul class="key-takeaways">
+        <li><span class="bullet bullet-pos"></span> <strong>Выручка ₽4.21M</strong> — лучшая неделя квартала; драйвер: рост платящих по премиум-курсам (+34%)</li>
+        <li><span class="bullet bullet-pos"></span> <strong>Активные студенты 4 821</strong> (+8.1%) — стабильный рост 6 недель подряд</li>
+        <li><span class="bullet bullet-pos"></span> <strong>Refund rate 2.4%</strong> — на 0.6 п.п. лучше плановых 3.0%; экономия резерва ~₽210k</li>
+        <li><span class="bullet bullet-att"></span> <strong>Completion rate 73%</strong> (-2.1 п.п.) — связано с запуском нового потока «Маркетинг и SMM», требует внимания</li>
+        <li><span class="bullet bullet-pos"></span> <strong>NPS 62</strong> (+4 пункта) — наивысший показатель с начала года</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="sep" />
+
+  <!-- Health Indicators -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">02</div>
+      <h2 class="section-title">Индикаторы здоровья бизнеса</h2>
+    </div>
+
+    <div class="health-grid">
+      <article class="health-card health-pos">
+        <div class="health-status">
+          <span class="health-light light-green"></span>
+          <span class="health-label">ON TRACK</span>
+        </div>
+        <div class="health-name">Рост выручки</div>
+        <div class="health-value mono">+18.2%</div>
+        <div class="health-target">План: +12% / факт: +18.2%</div>
+      </article>
+
+      <article class="health-card health-pos">
+        <div class="health-status">
+          <span class="health-light light-green"></span>
+          <span class="health-label">STRONG</span>
+        </div>
+        <div class="health-name">Маржинальность</div>
+        <div class="health-value mono">68%</div>
+        <div class="health-target">Q2 цель: 65% / факт: 68%</div>
+      </article>
+
+      <article class="health-card health-att">
+        <div class="health-status">
+          <span class="health-light light-amber"></span>
+          <span class="health-label">ATTENTION</span>
+        </div>
+        <div class="health-name">Завершение курсов</div>
+        <div class="health-value mono">73%</div>
+        <div class="health-target">Бенчмарк: 75% / факт: 73%</div>
+      </article>
+
+      <article class="health-card health-pos">
+        <div class="health-status">
+          <span class="health-light light-green"></span>
+          <span class="health-label">EXCELLENT</span>
+        </div>
+        <div class="health-name">Удовлетворённость</div>
+        <div class="health-value mono">62 NPS</div>
+        <div class="health-target">Лидер сегмента (бенчмарк: 48)</div>
+      </article>
+    </div>
+  </section>
+
+  <hr class="sep" />
+
+  <!-- Key Financial Metrics -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">03</div>
+      <h2 class="section-title">Ключевые финансовые показатели</h2>
+    </div>
+
+    <div class="kfm-grid">
+      <article class="kfm-card">
+        <div class="kfm-label">Выручка (Revenue)</div>
+        <div class="kfm-value mono">₽ 4 210 000</div>
+        <div class="kfm-deltas">
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs неделя 17</span>
+            <span class="kfm-delta pos">+18.2%</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs месяц назад</span>
+            <span class="kfm-delta pos">+24.1%</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">YTD vs LY</span>
+            <span class="kfm-delta pos">+47.3%</span>
+          </div>
+        </div>
+        <div class="kfm-chart"><canvas id="chartRev"></canvas></div>
+      </article>
+
+      <article class="kfm-card">
+        <div class="kfm-label">Валовая маржа (Gross Margin)</div>
+        <div class="kfm-value mono">68.2%</div>
+        <div class="kfm-deltas">
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs неделя 17</span>
+            <span class="kfm-delta pos">+1.4 п.п.</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs месяц назад</span>
+            <span class="kfm-delta pos">+2.8 п.п.</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">YTD vs LY</span>
+            <span class="kfm-delta pos">+5.1 п.п.</span>
+          </div>
+        </div>
+        <div class="kfm-chart"><canvas id="chartMargin"></canvas></div>
+      </article>
+
+      <article class="kfm-card">
+        <div class="kfm-label">EBITDA, недельная</div>
+        <div class="kfm-value mono">₽ 1 142 000</div>
+        <div class="kfm-deltas">
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs неделя 17</span>
+            <span class="kfm-delta pos">+22.4%</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs месяц назад</span>
+            <span class="kfm-delta pos">+31.2%</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">YTD vs LY</span>
+            <span class="kfm-delta pos">+62.8%</span>
+          </div>
+        </div>
+        <div class="kfm-chart"><canvas id="chartEbitda"></canvas></div>
+      </article>
+
+      <article class="kfm-card">
+        <div class="kfm-label">CAC payback period</div>
+        <div class="kfm-value mono">4.2 мес</div>
+        <div class="kfm-deltas">
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs неделя 17</span>
+            <span class="kfm-delta pos">−0.3 мес</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">vs месяц назад</span>
+            <span class="kfm-delta pos">−0.8 мес</span>
+          </div>
+          <div class="kfm-delta-row">
+            <span class="kfm-period">SaaS-бенчмарк</span>
+            <span class="kfm-delta pos">&lt; 6 мес ✓</span>
+          </div>
+        </div>
+        <div class="kfm-chart"><canvas id="chartCacPb"></canvas></div>
+      </article>
+    </div>
+  </section>
+
+  <hr class="sep" />
+
+  <!-- Strategic Initiatives -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">04</div>
+      <h2 class="section-title">Прогресс стратегических инициатив</h2>
+    </div>
+
+    <div class="initiatives">
+      <div class="init-row">
+        <div class="init-name">
+          <div class="init-title">Запуск курса «Data Science с нуля»</div>
+          <div class="init-meta">Owner: продуктовая команда · Дедлайн: июнь 2026</div>
+        </div>
+        <div class="init-progress">
+          <div class="init-bar"><div class="init-fill" style="width: 75%"></div></div>
+          <div class="init-pct">75%</div>
+        </div>
+        <div class="init-status status-on-track">on track</div>
+      </div>
+
+      <div class="init-row">
+        <div class="init-name">
+          <div class="init-title">Оптимизация воронки регистрации</div>
+          <div class="init-meta">Owner: маркетинг · Дедлайн: май 2026</div>
+        </div>
+        <div class="init-progress">
+          <div class="init-bar"><div class="init-fill" style="width: 60%"></div></div>
+          <div class="init-pct">60%</div>
+        </div>
+        <div class="init-status status-on-track">on track</div>
+      </div>
+
+      <div class="init-row">
+        <div class="init-name">
+          <div class="init-title">Внедрение AI-ментора в трёх курсах</div>
+          <div class="init-meta">Owner: tech · Дедлайн: июль 2026</div>
+        </div>
+        <div class="init-progress">
+          <div class="init-bar"><div class="init-fill" style="width: 40%"></div></div>
+          <div class="init-pct">40%</div>
+        </div>
+        <div class="init-status status-at-risk">at risk</div>
+      </div>
+
+      <div class="init-row">
+        <div class="init-name">
+          <div class="init-title">Расширение в 2 региона СНГ</div>
+          <div class="init-meta">Owner: BD · Дедлайн: сентябрь 2026</div>
+        </div>
+        <div class="init-progress">
+          <div class="init-bar"><div class="init-fill" style="width: 25%"></div></div>
+          <div class="init-pct">25%</div>
+        </div>
+        <div class="init-status status-on-track">on track</div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="sep" />
+
+  <!-- Risks & Opportunities -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">05</div>
+      <h2 class="section-title">Риски и возможности</h2>
+    </div>
+
+    <div class="ro-grid">
+      <article class="ro-col ro-risks">
+        <h3 class="ro-title"><span class="ro-tag ro-tag-risk">Риски</span></h3>
+        <ol class="ro-list">
+          <li>
+            <div class="ro-item-head">
+              <span class="ro-name">Снижение completion rate в курсе «Маркетинг и SMM»</span>
+              <span class="ro-sev sev-mid">Средний</span>
+            </div>
+            <p class="ro-desc">Завершение упало с 78% до 65% после запуска нового потока. Причина — изменение программы 5 модуля. Корректирующие действия: переработка контента до 12 мая.</p>
+          </li>
+          <li>
+            <div class="ro-item-head">
+              <span class="ro-name">Зависимость от 2 каналов привлечения (62% трафика)</span>
+              <span class="ro-sev sev-mid">Средний</span>
+            </div>
+            <p class="ro-desc">Контекст и SEO дают основной поток. Тестируем партнёрские интеграции и реферальную программу для диверсификации.</p>
+          </li>
+          <li>
+            <div class="ro-item-head">
+              <span class="ro-name">Рост стоимости рекламы в Telegram (+12% MoM)</span>
+              <span class="ro-sev sev-low">Низкий</span>
+            </div>
+            <p class="ro-desc">Канал даёт 7% лидов. CAC растёт, но в пределах допустимого. Рассматриваем переход на нативные форматы.</p>
+          </li>
+        </ol>
+      </article>
+
+      <article class="ro-col ro-opps">
+        <h3 class="ro-title"><span class="ro-tag ro-tag-opp">Возможности</span></h3>
+        <ol class="ro-list">
+          <li>
+            <div class="ro-item-head">
+              <span class="ro-name">B2B-формат для корпоративного обучения</span>
+              <span class="ro-sev sev-high">Высокий</span>
+            </div>
+            <p class="ro-desc">Поступило 4 запроса от HR-департаментов крупных компаний. Потенциал: ₽8–12M годовой контракт. Подготовка коммерческого предложения — до 18 мая.</p>
+          </li>
+          <li>
+            <div class="ro-item-head">
+              <span class="ro-name">Кросс-продажи между курсами</span>
+              <span class="ro-sev sev-mid">Средний</span>
+            </div>
+            <p class="ro-desc">Выпускники базовых курсов с conversion 14% переходят в продвинутые. Целенаправленная работа с этим сегментом может дать ~₽1.5M/мес дополнительной выручки.</p>
+          </li>
+          <li>
+            <div class="ro-item-head">
+              <span class="ro-name">Запуск подписочной модели premium-доступа</span>
+              <span class="ro-sev sev-mid">Средний</span>
+            </div>
+            <p class="ro-desc">Анализ показал интерес ~22% активной базы. Тестовый запуск 4 пилотных тарифов рекомендован к Q3 2026.</p>
+          </li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <hr class="sep" />
+
+  <!-- Cohort table -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">06</div>
+      <h2 class="section-title">Retention по когортам</h2>
+    </div>
+    <p class="section-note">% активных через N недель после первой покупки. Целевое значение для онлайн-обучения: ≥60% на W4, ≥40% на W12.</p>
+
+    <div class="cohort-board-wrap">
+      <table class="cohort-board">
+        <thead>
+          <tr>
+            <th>Когорта</th>
+            <th class="num">Студенты</th>
+            <th class="num">W0</th>
+            <th class="num">W1</th>
+            <th class="num">W2</th>
+            <th class="num">W4</th>
+            <th class="num">W8</th>
+            <th class="num">W12</th>
+            <th>Тренд</th>
+          </tr>
+        </thead>
+        <tbody id="cohortBoardBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr class="sep" />
+
+  <!-- Footnotes -->
+  <footer class="report-footer">
+    <div class="footnote-block">
+      <h4 class="footnote-title">Примечания</h4>
+      <ol class="footnotes">
+        <li>Все финансовые показатели рассчитаны по управленческой методологии; могут отличаться от RAS-отчётности.</li>
+        <li>Источник данных: Google Sheets с автообновлением каждые 15 минут.</li>
+        <li>Бенчмарки взяты из открытых отраслевых отчётов (Class Central 2025, Northwave EdTech Report Q1 2026).</li>
+        <li>Все сравнения с прошлым годом (LY) скорректированы на сезонность.</li>
+      </ol>
+    </div>
+    <div class="footer-meta">
+      <span>School Analytics · Confidential · Board Distribution Only</span>
+      <span class="mono">v 1.0 · 04.05.2026</span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
