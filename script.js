@@ -4,17 +4,17 @@
 // =====================================================================
 
 const C = {
-  navy: "#1E2940",
-  navySoft: "rgba(30, 41, 64, 0.10)",
-  green: "#1B7B47",
-  greenSoft: "rgba(27, 123, 71, 0.12)",
-  red: "#B5260A",
-  redSoft: "rgba(181, 38, 10, 0.10)",
-  amber: "#C28A1F",
-  text: "#0E1525",
-  textMuted: "#5C6577",
-  border: "#E5E3DB",
-  bg: "#FAFAF7",
+  navy: "#4F46E5",
+  navySoft: "rgba(79, 70, 229, 0.10)",
+  green: "#047857",
+  greenSoft: "rgba(4, 120, 87, 0.12)",
+  red: "#BE123C",
+  redSoft: "rgba(190, 18, 60, 0.10)",
+  amber: "#B45309",
+  text: "#0F172A",
+  textMuted: "#64748B",
+  border: "#E4E8F0",
+  bg: "#F6F8FB",
 };
 
 const FONT_SANS = '"Inter", -apple-system, sans-serif';
@@ -44,7 +44,7 @@ function miniTrend(canvasId, data, color) {
         backgroundColor: ctx => {
           const c = ctx.chart.ctx;
           const g = c.createLinearGradient(0, 0, 0, 60);
-          const rgb = color === C.navy ? "30, 41, 64" : color === C.green ? "27, 123, 71" : "181, 38, 10";
+          const rgb = color === C.navy ? "79, 70, 229" : color === C.green ? "4, 120, 87" : "190, 18, 60";
           g.addColorStop(0, `rgba(${rgb}, 0.18)`);
           g.addColorStop(1, `rgba(${rgb}, 0)`);
           return g;

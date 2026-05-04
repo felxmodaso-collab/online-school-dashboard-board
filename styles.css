@@ -1,24 +1,24 @@
-/* ===== Board Report — sober, typographic, financial-style ===== */
+/* ===== Board Report — clean, cool, pastel ===== */
 :root {
-  --bg: #FAFAF7;
+  --bg: #F6F8FB;
   --paper: #FFFFFF;
-  --border: #E5E3DB;
-  --border-strong: #C9C6BC;
-  --rule: #1C2333;
+  --border: #E4E8F0;
+  --border-strong: #CBD3E1;
+  --rule: #1E293B;
 
-  --text: #0E1525;
-  --text-secondary: #3D4655;
-  --text-muted: #5C6577;
-  --text-soft: #8C94A4;
+  --text: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --text-soft: #94A3B8;
 
-  --navy: #1E2940;
-  --navy-soft: #EEF1F8;
-  --green: #1B7B47;
-  --green-soft: #E6F2EC;
-  --red: #B5260A;
-  --red-soft: #FBEAE5;
-  --amber: #C28A1F;
-  --amber-soft: #FBF1DD;
+  --navy: #4F46E5;
+  --navy-soft: #EEF1FF;
+  --green: #047857;
+  --green-soft: #D1FAE5;
+  --red: #BE123C;
+  --red-soft: #FFE4E6;
+  --amber: #B45309;
+  --amber-soft: #FEF3C7;
 
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
